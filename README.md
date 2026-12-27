@@ -1,5 +1,15 @@
-# Gercek Dünya Oyunu
+# Gerçek Dünya Oyunu
 
-Bu depo Android icin gelistirilecek blok tabanli oyun projesidir.
+Android için çevrimdışı çalışacak blok tabanlı bir oyun prototipi.
 
-Proje dosyalari ve Android APK derleme duzeni sonraki adimlarda eklenecektir. Su an bu depo tamamlanmis bir oyun veya kurulabilir APK icermez.
+## İlk sürümde
+- Dokunmatik hareket ve bakış kontrolü
+- Blok kırma ve blok yerleştirme
+- Ev içi / dışı geçişi
+- Gece-gündüz ve yağmur seçenekleri
+- Cihazdan ses dosyası seçip çalma
+
+## Android APK
+GitHub Actions, her ana dala gönderimde Android hata ayıklama APK'sı üretir. Derleme başarılı olduğunda **Actions** sekmesindeki `Gercek-Dunya-Oyunu-APK` adlı dosya paketinden indirilebilir.
+
+Bu sürüm ilk oynanabilir prototiptir; telefonda ayrıca test edilmesi gerekir.
